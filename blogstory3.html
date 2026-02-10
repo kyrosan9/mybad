@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>From Classroom to Cables - Zoe Kylle R. Pelito</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #2b2e34;
+    scroll-behavior: smooth;
+  }
+
+  .container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+
+  h1, h2 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+    color: #2b2e34;
+  }
+
+  h2 {
+    font-size: 16px;
+    color: #5fa3a2;
+  }
+
+  .card {
+    border-left: 5px solid #5fa3a2;
+    padding: 20px 20px 20px 15px;
+    margin: 30px 0;
+    background: #fdfdfd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #5fa3a2;
+    margin-bottom: 10px;
+  }
+
+  .card-text {
+    font-size: 16px;
+    color: #2b2e34;
+    text-align: justify;
+    text-indent: 2em;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: justify;
+    text-indent: 2em;
+  }
+
+  ul {
+    padding-left: 40px;
+    margin-bottom: 15px;
+  }
+
+  li {
+    text-indent: 0;
+    margin-bottom: 5px;
+  }
+
+  .card img {
+  width:180px;
+  height:230px;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:18px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+  .card img:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 28px rgba(95,163,162,0.35);
+  }
+
+  .nav-buttons {
+    text-align: center;
+    margin: 40px 0;
+  }
+
+  .btn {
+    display: inline-block;
+    background-color: #5fa3a2;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #4a8281;
+    transform: translateY(-3px);
+  }
+
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+  }
+
+  .modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 12px;
+  }
+
+  #caption {
+    margin: 15px auto;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .close:hover {
+    color: #ccc;
+  }
+
+  @media (max-width:600px){
+    .container{
+      margin:40px auto;
+    }
+
+    .card img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+</style>
+</head>
+<body id="top">
+<div class="container">
+
+  <h1>From Classroom to Cables</h1>
+  <h2>by PELITO, ZOE KYLLE R.</h2>
+
+  <div class="card">
+    <img src="net1.jpg" alt="Introduction Image">
+    <div class="card-title">Introduction</div>
+    <div class="card-text">
+      <strong>“May future ba talaga ako sa IT?”</strong> Isa ito sa mga tanong na minsan pumasok sa isip ko lalo na kapag <em>sabay sabay ang deadlines, quizzes, at pressure sa school</em>. Bilang isang IT student, hindi laging malinaw kung saan ka ba talaga papunta dahil <strong>napakaraming choices</strong> sa field na ito.
+      <br><br>
+      Habang tumatagal ako sa college, <em>unti unti kong narerealize</em> na mahalaga pala ang pagkilala sa kung ano talaga ang gusto mo, <strong>hindi lang kung ano ang uso</strong> o sinasabi ng iba. Sa dami ng subjects na dinaanan ko, may isang area na <em>paulit-ulit na nakakakuha ng interest ko</em> ang <strong>networking</strong>.
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="net2.jpg" alt="Why I Want to be Network Engineer Image">
+    <div class="card-title">Bakit Gusto Kong Maging Network Engineer</div>
+    <div class="card-text">
+      Noong una, <em>wala talaga akong idea</em> kung ano ang ginagawa ng isang Network Engineer. Akala ko noon, ang IT ay <strong>puro coding at programming lang</strong>. Pero nung nagsimula na kaming mag aral tungkol sa networks, doon ko nakita kung gaano <strong>ka importante ang role nito</strong> sa araw araw na buhay natin.
+      <br><br>
+      Napaisip ako na halos lahat ng ginagawa natin ngayon <em>online classes, social media, games, at messaging</em> ay umaasa sa <strong>maayos na connection</strong>. Kapag nawalan ng network, <em>parang tumitigil ang lahat</em>. Doon ko naisip na gusto kong maging isa sa mga taong <strong>nag-eensure na tuloy-tuloy at maayos ang koneksyon</strong> ng mga tao at systems.
+      <br><br>
+      <strong>As a future Network Engineer, gusto kong:</strong>
+      <ul>
+        <li><em>maging parte ng team</em> na nagma-maintain ng <strong>maayos at secure na network</strong></li>
+        <li><strong>matutong humarap</strong> at mag solve ng <em>real network problems</em></li>
+        <li><em>maging dependable</em> kapag may <strong>technical issues</strong> na kailangang ayusin</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="net3.jpg" alt="Skills to Build Image">
+    <div class="card-title">Skills I Need to Build in the Next 5 Years</div>
+    <div class="card-text">
+      Alam ko na <strong>hindi sapat</strong> ang makapagtapos lang ng college. Kailangan kong <em>mag-invest ng oras at effort</em> para ma develop ang skills na kailangan sa industry. Sa susunod na limang taon, gusto kong <strong>palalimin ang understanding ko</strong> sa networking fundamentals tulad ng <em>routing, switching, at basic network security</em>.
+      <br><br>
+      Isa rin sa mga goals ko ay makakuha ng <strong>certifications tulad ng CCNA</strong> dahil malaking advantage ito lalo na sa <em>entry level jobs</em>. Bukod sa technical knowledge, gusto ko ring <strong>i-improve ang soft skills</strong> ko tulad ng <em>communication, teamwork, at patience</em> lalo na sa pag handle ng <strong>stressful situations</strong>.
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="net4.jpg" alt="Conclusion Image">
+    <div class="card-title">Conclusion / Reflection</div>
+    <div class="card-text">
+      Sa loob ng limang taon, <em>nakikita ko ang sarili ko</em> na nagtatrabaho sa field ng networking, <strong>patuloy na natututo</strong> at nag-aadjust sa mabilis na pagbabago ng technology. Hindi ko man alam lahat sa ngayon, <strong>alam kong bawat lesson at experience ay mahalaga</strong>.
+      <br><br>
+      Ang natutunan ko sa journey na ito ay <strong>hindi kailangang sigurado ka agad</strong>. Minsan, ang mahalaga ay <em>handa kang mag explore at matuto</em>. Para sa akin, ang <strong>networking</strong> ang career path na gusto kong tahakin dahil dito ko nakikita ang <em>growth ko bilang student at future professional</em>.
+      <br><br>
+      Mahaba pa ang lalakbayin ko, at sigurado akong <strong>maraming challenges</strong> ang darating. Pero <em>handa akong harapin</em> ang mga ito, <strong>matuto sa mga pagkakamali</strong>, at magpatuloy. <em>This is the future I am slowly building for myself.</em>
+    </div>
+  </div>
+
+
+  <div class="nav-buttons">
+    <a href="index.html" class="btn">Back to Home</a>
+    <a href="#top" class="btn">Back to Top</a>
+  </div>
+
+</div>
+
+<div id="imgModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImg">
+  <div id="caption"></div>
+</div>
+
+<script>
+var modal = document.getElementById("imgModal");
+var modalImg = document.getElementById("modalImg");
+var caption = document.getElementById("caption");
+
+var images = document.querySelectorAll(".card img");
+images.forEach(function(img){
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    caption.innerHTML = this.alt;
+  }
+});
+
+var closeBtn = document.getElementsByClassName("close")[0];
+closeBtn.onclick = function() {
+  modal.style.display = "none";
+}
+
+modal.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+</script>
+
+</body>
+</html>

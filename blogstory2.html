@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Escape From Reality - Highlighted Cards</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #2b2e34;
+    scroll-behavior: smooth;
+  }
+
+  .container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+
+  h1, h2 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+    color: #2b2e34;
+  }
+
+  h2 {
+    font-size: 16px;
+    color: #5fa3a2;
+  }
+
+  .card {
+    border-left: 5px solid #5fa3a2;
+    padding: 20px 20px 20px 15px;
+    margin: 30px 0;
+    background: #fdfdfd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #5fa3a2;
+    margin-bottom: 10px;
+  }
+
+  .card-text {
+    font-size: 16px;
+    color: #2b2e34;
+    text-align: justify;
+    text-indent: 2em;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: justify;
+    text-indent: 2em;
+  }
+
+  ul {
+    padding-left: 40px;
+    margin-bottom: 15px;
+  }
+
+  li {
+    text-indent: 0;
+    margin-bottom: 5px;
+  }
+
+  .card img {
+    width:180px;
+  height:230px;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:18px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+
+  .card img:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 28px rgba(95,163,162,0.35);
+  }
+
+  .nav-buttons {
+    text-align: center;
+    margin: 40px 0;
+  }
+
+  .btn {
+    display: inline-block;
+    background-color: #5fa3a2;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #4a8281;
+    transform: translateY(-3px);
+  }
+
+
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+  }
+
+  .modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 12px;
+  }
+
+  #caption {
+    margin: 15px auto;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .close:hover {
+    color: #ccc;
+  }
+
+  @media (max-width:600px){
+    .container{
+      margin:40px auto;
+    }
+
+    .card img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+
+</style>
+</head>
+<body id="top">
+
+<div class="container">
+
+  <h1>My Escape From Reality</h1>
+  <h2>by PELITO, ZOE KYLLE R.</h2>
+
+  <p>
+    <b>“Sayang lang oras mo sa larong yan.”</b> Ilang beses ko na tong narinig from my parents, kamag-anak, at minsan pati sa sarili ko. Well kasi for others, gaming is just playing. Walang silbi, walang ambag sa totoong buhay. Pero para sa akin, gaming was never just about winning or leveling up. It was my escape from reality.
+  </p>
+
+  <div class="card">
+    <img src="game1.jpg" alt="Why Gaming Matters Image">
+    <div class="card-title">Why Gaming Matters</div>
+    <div class="card-text">
+      Kapag sobrang bigat na sa pakiramdam ang problema sa pamilya, pressure sa school, at mga personal na challenges sa buhay, gaming became my way to reset and refresh. Hindi para takasan ang problema, kundi para makapagpahinga at mag-regain ng energy.
+    </div>
+  </div>
+
+  <p>
+    Hindi naging madali ang sabay-sabay na academic stress at personal problems, actually I was depressed nung highschool ako. Sa games, may control ako. May malinaw na goal. May progress kahit paunti-unti lang. Hindi tulad sa totoong buhay na minsan kahit anong effort mo, parang walang nangyayari at sometimes no one appreciates you.
+  </p>
+
+  <div class="card">
+    <img src="game2.jpg" alt="Important Lesson Image">
+    <div class="card-title">Important Lesson Learned</div>
+    <div class="card-text">
+      Gaming helped me: 
+      <ul>
+        <li>makalimot kahit sandali sa bigat ng araw</li>
+        <li>release stress that I couldn't tell others</li>
+        <li>maramdaman na may kaya pa akong tapusin</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    Habang tumatagal, napansin ko na hindi lang pala escape ang gaming. Unti-unti, it helped me bloom into something more significant. May mga kaibigan akong nakilala online na naging parte ng buhay ko. Eventually, natutunan kong mag-balance ng oras sa pagitan ng acads at gaming. It's not easy pero natuto akong mag-manage ng time, mag-set ng priorities, at maging disciplined.
+  </p>
+
+  <div class="card">
+    <img src="game3.jpg" alt="Conclusion Image">
+    <div class="card-title">Conclusion / Reflection</div>
+    <div class="card-text">
+      Ngayon, mas naiintindihan ko na hindi masama ang magkaroon ng escape, lalo na kung tinutulungan ka nitong mag grow. Gaming didn’t solve all my problems, pero it helped me survive them and grow from them. Hindi sayang ang oras kung ginamit mo ito para maging mas mabuting version ng sarili mo.
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <a href="index.html" class="btn">Back to Home</a>
+    <a href="#top" class="btn">Back to Top</a>
+  </div>
+
+</div>
+
+<div id="imgModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImg">
+  <div id="caption"></div>
+</div>
+
+<script>
+var modal = document.getElementById("imgModal");
+var modalImg = document.getElementById("modalImg");
+var caption = document.getElementById("caption");
+
+var images = document.querySelectorAll(".card img");
+images.forEach(function(img){
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    caption.innerHTML = this.alt;
+  }
+});
+
+var closeBtn = document.getElementsByClassName("close")[0];
+closeBtn.onclick = function() {
+  modal.style.display = "none";
+}
+
+modal.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+
